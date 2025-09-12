@@ -1,0 +1,56 @@
+
+Backend server creation for basic project
+
+[ root@ip-172-31-22-202 ~ ]# history
+    1  11/09/25 20:41:53 dnf module disable nodejs -y
+    2  11/09/25 20:41:53 dnf module disable nodejs -y
+    3  11/09/25 22:48:20 dnf module enable nodejs:20 -y
+    4  11/09/25 22:48:51 dnf install nodejs -y
+    5  11/09/25 22:58:47 useradd expense
+    6  11/09/25 22:59:28 mkdir /app
+    7  11/09/25 22:59:30 ll
+    8  11/09/25 22:59:33 ls -lrth
+    9  11/09/25 22:59:44 ls -lrth /
+   10  11/09/25 23:00:01 curl -o /tmp/backend.zip https://expense-builds.s3.us-east-1.amazonaws.com/expense-backend-v2.zip
+   11  11/09/25 23:00:12 cd /app
+   12  11/09/25 23:00:23 unzip /tmp/backend.zip
+   13  11/09/25 23:00:32 cd /app
+   14  11/09/25 23:00:55 npm install
+   15  11/09/25 23:02:43 vim /etc/systemd/system/backend.service
+   16  11/09/25 23:03:05 cat /etc/systemd/system/backend.service
+   17  11/09/25 23:03:28 systemctl daemon-reload
+   18  11/09/25 23:03:42 systemct backend start
+   19  11/09/25 23:03:52 systemctl start backend
+   20  11/09/25 23:03:59 systemctl status backend
+   21  11/09/25 23:04:14 systemctl enable backend
+   22  11/09/25 23:04:19 systemctl status backend
+   23  11/09/25 23:04:29 systemctl restart backend
+   24  11/09/25 23:04:31 systemctl status backend
+   25  11/09/25 23:05:08 dnf install mysql -y
+   26  11/09/25 23:05:52 cd
+   27  11/09/25 23:07:04 mysql -h 54.159.22.208 -uroot -proot@123 < /app/schema/backend.sql
+   28  11/09/25 23:08:50 mysql -h 54.159.22.208 -uroot -pExpenseApp@1  < /app/schema/backend.sql
+   29  11/09/25 23:24:36 vim /etc/systemd/system/backend.service
+   30  11/09/25 23:26:13 systemctl daemon-reload
+   31  11/09/25 23:26:19 systemctl restart backend
+   32  11/09/25 23:26:23 systemctl status backend
+   33  11/09/25 23:26:29 mysql -h 54.159.22.208 -uroot -pExpenseApp@1  < /app/schema/backend.sql
+   34  11/09/25 23:27:58 systemctl status backend
+   35  11/09/25 23:28:19 mysql -h 54.159.22.208 -uroot -pExpenseApp@1 < /app/schema/backend.sql
+   36  11/09/25 23:32:11 mysql -h 172.31.21.37 -uroot -pExpenseApp@1 < /app/schema/backend.sql
+   37  11/09/25 23:36:52 mysql -h 172.31.21.37 -uroot -proot@123 < /app/schema/backend.sql
+   38  11/09/25 23:37:23 mysql -h 172.31.21.37 -uroot -pExpenseApp@1  < /app/schema/backend.sql
+   39  11/09/25 23:37:55 mysql -h 172.31.21.37 -uroot -pExpenseApp@1 < /app/schema/backend.sql
+   40  11/09/25 23:38:48 mysql -h 172.31.21.37 -uroot -proot@123 < /app/schema/backend.sql
+   41  11/09/25 23:39:43 echo $?
+   42  11/09/25 23:41:36  mysql -h 172.31.21.37 -uroot -p'root@123' --verbose < /app/schema/backend.sql 2> /tmp/mysql_import.err
+   43  11/09/25 23:41:48 tail -n +1 /tmp/mysql_import.err
+   44  11/09/25 23:41:57 mysql -h 172.31.21.37 -uroot -p < /app/schema/backend.sql
+   45  11/09/25 23:47:55 telnet 172.31.21.37 3306
+   46  12/09/25 00:16:24 dnf install ngnix
+   47  12/09/25 00:42:16 history
+
+3.95.198.181 | 172.31.22.202 | t3.micro | null
+[ root@ip-172-31-22-202 ~ ]#
+
+

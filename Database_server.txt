@@ -1,0 +1,36 @@
+Database server creation
+============================
+54.159.22.208 | 172.31.21.37 | t3.micro | null
+[ root@ip-172-31-21-37 ~ ]# history
+    1  11/09/25 20:00:02 clear
+    2  11/09/25 20:07:29 dnf install mysql-server -y
+    3  11/09/25 20:26:36 systemctl enable mysql
+    4  11/09/25 20:26:52 systemctl enable mysqld
+    5  11/09/25 20:26:59 systemctl start mysqld
+    6  11/09/25 20:27:22 systemctl status mysqld
+    7  11/09/25 20:28:07 mysql_secure_installation --set-root-pass root@123
+    8  11/09/25 20:29:51 ps -ef | grep mysqld
+    9  11/09/25 20:32:27 mysql
+   10  11/09/25 20:00:02 clear
+   11  11/09/25 20:07:29 dnf install mysql-server -y
+   12  11/09/25 20:26:36 systemctl enable mysql
+   13  11/09/25 20:26:52 systemctl enable mysqld
+   14  11/09/25 20:26:59 systemctl start mysqld
+   15  11/09/25 20:27:22 systemctl status mysqld
+   16  11/09/25 20:28:07 mysql_secure_installation --set-root-pass root@123
+   17  11/09/25 20:29:51 ps -ef | grep mysqld
+   18  11/09/25 20:32:27 mysql
+   19  11/09/25 22:47:23 history
+   20  11/09/25 22:47:27 clear
+   21  11/09/25 22:47:56 dnf module enable nodejs:20 -y
+   22  11/09/25 23:05:26 ipconfig
+   23  11/09/25 23:05:28 ifconfig
+   24  11/09/25 23:08:17 passwd mysql
+   25  11/09/25 23:38:22 cat /etc/passwd
+   26  11/09/25 23:38:33 passwd mysql
+   27  11/09/25 23:39:19 mysql -uroot -p
+   28  11/09/25 23:39:52 mysql -h 172.31.21.37 -uroot -p
+   29  12/09/25 00:38:06 history
+
+54.159.22.208 | 172.31.21.37 | t3.micro | null
+[ root@ip-172-31-21-37 ~ ]#

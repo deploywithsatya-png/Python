@@ -1,0 +1,32 @@
+Front end server creation
+-------------------------
+[ root@ip-172-31-20-176 ~ ]# history
+    1  12/09/25 00:16:44 dnf install ngnix -y
+    2  12/09/25 00:23:02 dnf install nginx -y
+    3  12/09/25 00:23:30 systemctl enable ngnix
+    4  12/09/25 00:23:42 systemctl enable nginx
+    5  12/09/25 00:23:56 systemctl status nginx
+    6  12/09/25 00:24:15 systemctl start nginx
+    7  12/09/25 00:24:19 systemctl status nginx
+    8  12/09/25 00:24:49 cd /usr/share/nginx/
+    9  12/09/25 00:24:51 ll
+   10  12/09/25 00:24:56 cd html/
+   11  12/09/25 00:24:57 ll
+   12  12/09/25 00:25:02 cd
+   13  12/09/25 00:25:22 rm -rf /usr/share/nginx/html/*
+   14  12/09/25 00:25:29 curl -o /tmp/frontend.zip https://expense-builds.s3.us-east-1.amazonaws.com/expense-frontend-v2.zip
+   15  12/09/25 00:25:51 cd /usr/share/nginx/html
+   16  12/09/25 00:26:09 unzip /tmp/frontend.zip
+   17  12/09/25 00:26:33 cd
+   18  12/09/25 00:26:54 vim /etc/nginx/default.d/
+   19  12/09/25 00:27:32 vim /etc/nginx/default.d/expense.conf
+   20  12/09/25 00:28:34 systemctl restart nginx
+   21  12/09/25 00:28:41 systemctl status nginx
+   22  12/09/25 00:29:28 telnet 172.31.21.37 80
+   23  12/09/25 00:29:32 telnet 172.31.21.37 8080
+   24  12/09/25 00:31:45 systemctl restart nginx
+   25  12/09/25 00:31:47 telnet 172.31.21.37 8080
+   26  12/09/25 00:43:36 history
+
+34.228.61.229 | 172.31.20.176 | t3.micro | null
+[ root@ip-172-31-20-176 ~ ]#
